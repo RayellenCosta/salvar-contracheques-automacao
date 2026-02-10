@@ -1,3 +1,11 @@
+# Cache do Python
 __pycache__/
+
+# Arquivos temporários do Excel
 ~$*.xls*
+
+# Pastas e arquivos gerados pela automação
 SALVOS/
+CONTRACHEQUES/
+*.pdf
+*.mp4
